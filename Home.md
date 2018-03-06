@@ -29,3 +29,16 @@ The global variables are going to be de following:
 * **currAccessibility** - The current capacity of accessibility of the city
 * **minSocial** - The minimum social inclusion that the city needs to be happy 
 * **currSocial** - The current amount of social inclusion of the city
+
+#Levels
+**sewerLevel**
+**policeLevel**
+**firefighterLevel**
+**hospitalLevel**
+**ecologyLevel**
+**jobsLevel**
+**laneLevel**
+**rampLevel**
+**transportLevel**
+**luminaryLevel**
+**bikewayLevel**
