@@ -31,14 +31,14 @@ The global variables are going to be de following:
 * **currSocial** - The current amount of social inclusion of the city
 
 #Levels
-**sewerLevel**
-**policeLevel**
-**firefighterLevel**
-**hospitalLevel**
-**ecologyLevel**
-**jobsLevel**
-**laneLevel**
-**rampLevel**
-**transportLevel**
-**luminaryLevel**
-**bikewayLevel**
+* **sewerLevel**
+* **policeLevel**
+* **firefighterLevel**
+* **hospitalLevel**
+* **ecologyLevel**
+* **jobsLevel**
+* **laneLevel**
+* **rampLevel**
+* **transportLevel**
+* **luminaryLevel**
+* **bikewayLevel**
