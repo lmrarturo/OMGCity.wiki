@@ -44,3 +44,4 @@ The global variables are going to be de following:
 * **transportLevel**
 * **luminaryLevel**
 * **bikewayLevel**
+* **houseLevel**
